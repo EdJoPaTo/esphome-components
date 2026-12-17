@@ -1,0 +1,10 @@
+---
+esp32:
+  variant: esp32c6
+  board: seeed_xiao_esp32c6
+
+status_led:
+  pin:
+    number: GPIO15
+    ignore_strapping_warning: true
+    inverted: true
