@@ -15,7 +15,7 @@ mqtt:
       then:
         - deep_sleep.prevent: deep_sleep_1
     - topic: espHome-${devicename}/sleep
-      payload: 'now'
+      payload: now
       then:
         - deep_sleep.enter:
             id: deep_sleep_1

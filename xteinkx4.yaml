@@ -60,12 +60,12 @@ sensor:
     device_class: battery
     state_class: measurement
     entity_category: diagnostic
-    unit_of_measurement: "%"
+    unit_of_measurement: '%'
     filters:
       - calibrate_linear:
           datapoints:
-          - 3.45 -> 0.0
-          - 4.1 -> 100.0
+            - 3.45 -> 0.0
+            - 4.1 -> 100.0
 
 display:
   - platform: epaper_spi
@@ -83,7 +83,7 @@ display:
     reset_pin: GPIO5
     busy_pin:
       number: GPIO6
-      inverted: False
+      inverted: false
       mode:
-        input: True
-        pulldown: True
+        input: true
+        pulldown: true
