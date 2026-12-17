@@ -33,6 +33,11 @@ binary_sensor:
       number: GPIO20
 
 sensor:
+  - platform: internal_temperature
+    id: internal_temp
+    name: Internal Temperature
+    entity_category: diagnostic
+
   - platform: adc
     pin: GPIO0
     id: battery_voltage

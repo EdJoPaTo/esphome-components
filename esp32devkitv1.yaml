@@ -9,3 +9,9 @@ status_led:
   pin:
     number: GPIO2
     ignore_strapping_warning: true
+
+sensor:
+  - platform: internal_temperature
+    id: internal_temp
+    name: Internal Temperature
+    entity_category: diagnostic
