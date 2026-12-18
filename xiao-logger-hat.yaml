@@ -1,0 +1,34 @@
+# https://github.com/potblitd/XIAO-log/blob/d6bd2f9b61d0c563a511efeceeb16d5f4aa3e286/code/esphome-xiaohat.yaml
+# Requires the board to be set correctly so the D numbered GPIO pins are mapped correctly. They differ between the different XIAO boards.
+---
+esphome:
+  on_boot:
+    priority: 1200 # enable before I2C is initialized
+    then:
+      - output.turn_on: switch_sensors
+
+output:
+  - platform: gpio
+    id: switch_sensors
+    pin: D10
+    inverted: true # not in the config linked above, specific for the C6?
+
+i2c:
+  sda: D4
+  scl: D5
+
+sensor:
+  - platform: bh1750
+    id: sensor_bh1750
+    name: Illuminance
+  - platform: sht4x
+    id: sensor_sht4x
+    temperature:
+      name: Temperature
+    humidity:
+      name: Humidity
+
+# While its on here too I have currently no use for it
+# time:
+#   - platform: pcf8563
+#     id: pcf8563_time

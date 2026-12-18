@@ -1,0 +1,13 @@
+---
+packages:
+  - !include xiao-logger-hat.yaml
+
+sensor:
+  - platform: adc
+    id: battery_voltage
+    name: Battery Voltage
+    pin: D1
+    attenuation: 12db
+    samples: 16
+    filters:
+      - multiply: 2.0 # divider ratio (R1+R2)/R2
