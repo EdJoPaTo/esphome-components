@@ -43,7 +43,6 @@ sensor:
     id: battery_voltage
     name: Battery Voltage
     entity_category: diagnostic
-    update_interval: 30s
     attenuation: 12db
     filters:
       - multiply: 2
